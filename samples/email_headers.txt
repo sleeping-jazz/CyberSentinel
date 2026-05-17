@@ -1,0 +1,9 @@
+From: "Security Team" <security@example.com>
+To: user@example.net
+Subject: Action required
+Date: Sun, 17 May 2026 10:00:00 +0530
+Message-ID: <demo@example.com>
+
+Received: by demo.mail.example.com with SMTP id abc123;
+        Sun, 17 May 2026 10:00:00 +0530 (IST)
+
